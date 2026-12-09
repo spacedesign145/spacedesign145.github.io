@@ -161,7 +161,7 @@ h3 { font-size: clamp(21px, 1.7vw, 26px); line-height: 1.2; font-weight: 500; le
 .clients .eyebrow { grid-column: 1 / span 3; }
 .client-list { grid-column: 4 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; }
 .client-list { align-items: center; }
-@media (min-width: 1100px) { .client-list { flex-wrap: nowrap; column-gap: 20px; } }
+@media (min-width: 1180px) { .client-list { flex-wrap: nowrap; column-gap: 20px; } }
 .client-list img { display: block; flex: none; height: calc(var(--k, 1) * clamp(22px, 1.8vw, 28px)); width: auto; }
 
 /* ---------- Section headings ---------- */
